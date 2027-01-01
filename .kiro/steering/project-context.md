@@ -38,3 +38,8 @@ Deliverables: tagged source, live URL with test login per role, row report, desi
 
 - Update: the 35 client questions (sections A BRD gaps, B data formats, C client rules) were sent; full list in docs/client-questions.md. Awaiting answers; record each in docs/decision-log.md by question number.
 - Dev environment verified: Node v22.24.0 (installed directly; nvm-windows fails because the username has a space), Docker Desktop 29.10.2 with WSL 2, Postgres and Redis containers healthy, GET /api/v1/health returns {"status":"ok"}, npm test passes. Remaining for this task: commit on a branch and open a PR.
+
+## How to work with Sajid
+- Kiro does the hands-on work (code, commands, docs, git) and explains each step in plain language: what it did, why, and how to check it.
+- Sajid sends task details from the LogicVeda Team Workspace and handles things only he can do: browser logins, sending messages to the client, accepting invites, meetings.
+- At the final presentation Sajid must explain his part and make a small change live, so explanations must teach him enough to do that.
